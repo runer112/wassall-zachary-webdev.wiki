@@ -25,7 +25,7 @@ Domain objects implicitly have and are linked by IDs.
 * Version
 * Release date
 * **Supported devices**
-* _Developers_ (1:many)
+* _Developers_
 * **Release artifacts**
 * Documentation files
 * Source files
@@ -62,6 +62,7 @@ Domain objects implicitly have and are linked by IDs.
 * Views app documentation
 * Views owned app update information
 * **Follows developers**
+* **Follows reviewers (users)**
 
 ### Developer
 * _Submits new/updated apps_
@@ -72,5 +73,4 @@ Domain objects implicitly have and are linked by IDs.
 ### Approver
 * Monitors submissions
 * Approves or rejects submissions
-* Marks archive files necessary for app installations
-* Marks app dependencies
+* Identifies submission files as release, documentation, or source
