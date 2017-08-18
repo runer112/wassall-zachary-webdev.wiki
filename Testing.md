@@ -15,12 +15,12 @@
 4. Select a star rating (the "Create" button is disabled until this is done). Provide a title and description and create the review (a review can be created without these, but will not show up in review lists as it has no text).
 5. The browser should return to the app detail page with the new review in the review list at the bottom of the page. Additionally, the total score and rating count under the download button in the top-right should be updated.
 
-## Search
+## Third-party search
 1. Log in as any user (or no user).
 2. Make a search. (Note: The public site's search functionality does not implement paging and additional info must be fetched for each result individually, so large result sets may take a long time to load. I often use the query "query" in testing.)
 3. For each search result, the following information should be presented: category (formatted as a label), app title (link to detail page, which is truncated as necessary not to overlap with the stars), total score (read-only stars), and description (truncated to 6 lines).
 
-## Search detail
+## Third-party search detail
 1. Log in as any user (or no user).
 2. Search for "axe parser" and click the title for the second entry, "Axe Parser 1.2.2".
 3. Verify that all the vital information appears (going from top-to-bottom): title, authors, date published, download button, rating info, description, screenshots, and reviews.
